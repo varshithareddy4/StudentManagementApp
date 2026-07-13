@@ -22,4 +22,4 @@ This is an Android application developed using Java and Firebase Realtime Databa
 3. Run the app on an emulator or Android device.
 
 ## Author
-Jangiti Srihitha
+Pasham Varshitha
