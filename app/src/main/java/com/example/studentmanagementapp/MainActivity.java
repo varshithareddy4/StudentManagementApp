@@ -46,10 +46,6 @@ public class MainActivity extends AppCompatActivity {
                 return;
             }
 
-            if (phone.isEmpty()) {
-                etPhone.setError("Enter Phone Number");
-                return;
-            }
 
 
             DatabaseReference ref = FirebaseDatabase.getInstance(
